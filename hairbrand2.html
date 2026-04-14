@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Hair Empire</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff0f5;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    background:#800040;
+    color:white;
+    padding:15px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin:0 15px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* ===== MAIN LAYOUT ===== */
+.main-container{
+    display:flex;
+    padding:30px;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar{
+    width:250px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    margin-right:30px;
+}
+
+.sidebar h3{
+    margin-bottom:15px;
+    color:#800040;
+}
+
+.sidebar ul{
+    list-style:none;
+    margin-bottom:20px;
+}
+
+.sidebar ul li{
+    margin:10px 0;
+}
+
+.sidebar ul li a{
+    text-decoration:none;
+    color:#333;
+}
+
+.sidebar ul li a:hover{
+    color:#e60073;
+}
+
+.filter-box{
+    margin-bottom:20px;
+}
+
+.filter-box label{
+    display:block;
+    margin:5px 0;
+}
+
+/* ===== PRODUCTS ===== */
+.products{
+    flex:1;
+}
+
+.products h2{
+    margin-bottom:20px;
+    color:#800040;
+}
+
+.product-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.card h3{
+    margin:10px 0;
+    color:#800040;
+}
+
+.price{
+    color:#e60073;
+    font-weight:bold;
+    font-size:18px;
+}
+
+button{
+    margin-top:10px;
+    padding:8px 15px;
+    background:#800040;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#e60073;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#800040;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">Luxury Hair Empire</div>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="main-container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h3>Categories</h3>
+        <ul>
+            <li><a href="#">Straight Hair</a></li>
+            <li><a href="#">Curly Hair</a></li>
+            <li><a href="#">Body Wave</a></li>
+            <li><a href="#">Wigs</a></li>
+        </ul>
+
+        <div class="filter-box">
+            <h3>Price Range</h3>
+            <label><input type="checkbox"> ₦50,000 - ₦80,000</label>
+            <label><input type="checkbox"> ₦80,000 - ₦100,000</label>
+            <label><input type="checkbox"> ₦100,000+</label>
+        </div>
+
+        <div class="filter-box">
+            <h3>Hair Length</h3>
+            <label><input type="checkbox"> 10 - 14 inches</label>
+            <label><input type="checkbox"> 16 - 20 inches</label>
+            <label><input type="checkbox"> 22 - 30 inches</label>
+        </div>
+
+        <div class="filter-box">
+            <h3>Hair Color</h3>
+            <label><input type="checkbox"> Black</label>
+            <label><input type="checkbox"> Brown</label>
+            <label><input type="checkbox"> Blonde</label>
+            <label><input type="checkbox"> Ombre</label>
+        </div>
+    </div>
+
+    <!-- PRODUCTS -->
+    <div class="products">
+        <h2>Available Products</h2>
+
+        <div class="product-container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1608245449230-4ac19066d2d0">
+                <h3>Brazilian Straight (Black)</h3>
+                <p class="price">₦85,000</p>
+                <button>Buy Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1596704017254-975eb6f67a1e">
+                <h3>Peruvian Curly (Brown)</h3>
+                <p class="price">₦95,000</p>
+                <button>Buy Now</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1603570419880-0d0cfe05ef18">
+                <h3>Blonde Body Wave</h3>
+                <p class="price">₦110,000</p>
+                <button>Buy Now</button>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>📍 Abuja, Nigeria | 📞 +234 812 345 6789</p>
+    <p>© 2026 Luxury Hair Empire. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
